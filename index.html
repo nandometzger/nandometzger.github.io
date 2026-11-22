@@ -377,7 +377,7 @@ function revealEmail(el) {
                       <br>
                       Vukasin Bozic,
                       Isidora Slavkovic,
-                      Dominik Narnhofer,
+                      <a href="https://scholar.google.com/citations?user=tFx8AhkAAAAJ&hl=en">Dominik Narnhofer</a>,
                       <strong>Nando Metzger</strong>,
                       Denis Rozumny,
                       <a href="https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en">Konrad Schindler</a>,
@@ -534,6 +534,48 @@ function revealEmail(el) {
                   <tr class="card lead">
                     <td class="card-media">
                       <div class="one">
+                        <div class="two" id='marigoldSSD_image'>
+                          <video width="132" height="132" muted loop playsinline preload="none" style="object-fit: cover;">
+                            <source src="assets/images/marigold_ssd_showcase.mp4" type="video/mp4">
+                          </video>
+                        </div>
+                        <img src='assets/images/marigold_ssd_teaser.jpg' width="132" height="132"
+                          style="object-fit: cover;" alt="Marigold-SSD teaser" loading="lazy">
+                      </div>
+                    </td>
+                    <td class="card-text">
+                      <a href="https://dtu-pas.github.io/marigold-ssd/">
+                        <span class="papertitle">Need for Speed: Zero-Shot Depth Completion with Single-Step
+                          Diffusion</span>
+                      </a>
+                      <br>
+                      <a href="https://scholar.google.com/citations?user=Afmk1FYAAAAJ">Jakub Gregorek</a>,
+                      <a href="https://scholar.google.com/citations?user=LVACmX4AAAAJ">Paraskevas Pegios</a>,
+                      <strong>Nando Metzger</strong>,
+                      <a href="https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en">Konrad Schindler</a>,
+                      <a href="https://theodorakontogianni.github.io/">Theodora Kontogianni</a>,
+                      <a href="https://lanalpa.github.io/">Lazaros Nalpantidis</a>
+                      <br>
+                      <em>CVPR Workshops (NTIRE)</em>, 2026
+                      <br>
+                      <a href="https://dtu-pas.github.io/marigold-ssd/">project page</a>
+                      /
+                      <a href="https://openaccess.thecvf.com/content/CVPR2026W/NTIRE/papers/Gregorek_Need_for_Speed_Zero-Shot_Depth_Completion_with_Single-Step_Diffusion_CVPRW_2026_paper.pdf">paper</a>
+                      /
+                      <a href="https://arxiv.org/abs/2603.10584">arXiv</a>
+                      /
+                      <a href="https://github.com/dtu-pas/marigold-ssd">code</a>
+                      <p>
+                        Marigold-SSD turns diffusion-based depth completion into a single step: a late-fusion
+                        finetune of Marigold replaces costly test-time optimization, keeping strong zero-shot
+                        generalization at a fraction of the inference time.
+                      </p>
+                    </td>
+                  </tr>
+
+                  <tr class="card lead">
+                    <td class="card-media">
+                      <div class="one">
                         <div class="two" id='thera_image'><video width="132" height="132" muted loop playsinline preload="none" style="object-fit: cover;">
                             <source src="assets/images/thera_zebra.mp4" type="video/mp4">
                             Your browser does not support the video tag.
@@ -550,7 +592,7 @@ function revealEmail(el) {
                       <br>
                       <a href="https://github.com/alebeck">Alexander Becker</a>,
                       <a href="https://rcdaudt.github.io/">Rodrigo Caye Daudt</a>,
-                      Dominik Narnhofer,
+                      <a href="https://scholar.google.com/citations?user=tFx8AhkAAAAJ&hl=en">Dominik Narnhofer</a>,
                       <a href="https://petertor.github.io/">Torben Peters</a>,
                       <strong>Nando Metzger</strong>,
                       <a href="https://scholar.google.ch/citations?user=sxLG1rgAAAAJ&hl=en">Jan Dirk Wegner</a>,
@@ -775,9 +817,12 @@ function revealEmail(el) {
                     <td class="card-media">
                       <div class="one">
                         <div class="two" id='damage_image'>
-                          <img src='assets/damage2.jpg' width=100% alt="The Potential of Copernicus Satellites for Disaster Response teaser" loading="lazy">
+                          <video width="132" height="132" muted loop playsinline preload="none" style="object-fit: cover;">
+                            <source src="assets/images/damage_showcase.mp4" type="video/mp4">
+                          </video>
                         </div>
-                        <img src='assets/damage.jpg' width="160" alt="The Potential of Copernicus Satellites for Disaster Response teaser" loading="lazy">
+                        <img src='assets/images/damage_teaser.jpg' width="132" height="132"
+                          style="object-fit: cover;" alt="The Potential of Copernicus Satellites for Disaster Response teaser" loading="lazy">
                       </div>
                     </td>
                     <td class="card-text">
@@ -800,13 +845,53 @@ function revealEmail(el) {
                       <a href="https://isprs-annals.copernicus.org/articles/XI-2-2026/831/2026/">paper</a> /
                       <a href="https://doi.org/10.5194/isprs-annals-XI-2-2026-831-2026">DOI</a> /
                       <a href="https://arxiv.org/abs/2511.05461">arXiv</a> /
-                      <a href="https://github.com/prs-eth/xbd-s12">code</a>
+                      <a href="https://github.com/prs-eth/xbd-s12">code</a> /
+                      <a href="https://zenodo.org/records/18960454">dataset</a> /
+                      <a href="https://huggingface.co/collections/prs-eth/xbd-s12">models</a>
                       <p>
                         We investigate whether medium-resolution Copernicus Sentinel-1 and Sentinel-2 imagery can
                         support rapid building damage assessment after disasters.
                         We introduce the xBD-S12 dataset and show that, despite 10&nbsp;m resolution, building damage
                         can be mapped reliably across many events, making Copernicus data a practical complement to
                         limited very-high resolution imagery.
+                      </p>
+                    </td>
+                  </tr>
+
+                  <tr class="card">
+                    <td class="card-media">
+                      <div class="one">
+                        <div class="two" id='elevate_image'>
+                          <video width="132" height="132" muted loop playsinline preload="none" style="object-fit: cover;">
+                            <source src="assets/images/elevate_showcase.mp4" type="video/mp4">
+                          </video>
+                        </div>
+                        <img src='assets/images/elevate_teaser.jpg' width="132" height="132"
+                          style="object-fit: cover;" alt="Guided Super-Resolution of Digital Elevation Models teaser" loading="lazy">
+                      </div>
+                    </td>
+                    <td class="card-text">
+                      <a href="https://arxiv.org/abs/2609.11886">
+                        <span class="papertitle">⛰️ Guided Super-Resolution of Digital Elevation Models with
+                          Diffusion-Based Image Generators</span>
+                      </a>
+                      <br>
+                      <a href="https://armandnicolicioiu.github.io/">Armand Mihai Nicolicioiu</a>,
+                      <a href="https://scholar.google.com/citations?user=tFx8AhkAAAAJ&hl=en">Dominik Narnhofer</a>,
+                      <strong>Nando Metzger</strong>,
+                      <a href="https://dpanangian.com/">Daniel Panangian</a>,
+                      <a href="https://scholar.google.com/citations?user=oPr46YIAAAAJ&hl=en">Ksenia Bittner</a>,
+                      <a href="https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en">Konrad Schindler</a>
+                      <br>
+                      <em>arXiv preprint</em>, 2026
+                      <br>
+                      <a href="https://arxiv.org/abs/2609.11886">arXiv</a>
+                      /
+                      <a href="https://arxiv.org/pdf/2609.11886">pdf</a>
+                      <p>
+                        Elevate super-resolves coarse 5&nbsp;m surface models to 0.5&nbsp;m by guiding a diffusion-based
+                        image generator with high-resolution aerial imagery, transferring building outlines and roof
+                        structures that only the image shows into the elevation map.
                       </p>
                     </td>
                   </tr>
