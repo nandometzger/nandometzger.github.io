@@ -715,6 +715,13 @@ ul.talks .talk-year {
   margin-top: 2px;
 }
 
+/* A link inside a note (the thesis) takes the note's own face and size: the
+   global `a` rule would otherwise set it in 14px Lato in the middle of a mono
+   line. */
+.exp-note a {
+  font: inherit;
+}
+
 .exp-date {
   text-align: right;
   color: #666;
