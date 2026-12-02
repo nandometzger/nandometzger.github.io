@@ -977,3 +977,8 @@ ul.talks .talk-year {
     padding: 7px 0;
   }
 }
+
+/* Awards on a paper card. Was <font color="red">, which HTML5 dropped. */
+.award {
+  color: red;
+}

@@ -9,7 +9,9 @@
 
   <meta name="author" content="Nando Metzger">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="shortcut icon" href="assets/images/favicon/favicon.ico" type="image/x-icon">
+  <link rel="icon" href="assets/images/favicon/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="assets/images/favicon/apple-touch-icon.png">
   <meta name="description" content="Nando Metzger is a computer vision researcher working on generative models for 3D and 4D reconstruction, multi-view perception, geometric vision and neural rendering. Ph.D. from ETH Zurich, with research at Google and Meta Reality Labs. Publications at CVPR, ICCV, NeurIPS, TPAMI and ISPRS.">
   <link rel="canonical" href="https://nandometzger.github.io/">
 
@@ -19,15 +21,18 @@
   <meta property="og:title" content="Nando Metzger - Generative 3D/4D Vision Researcher">
   <meta property="og:description" content="Nando Metzger is a computer vision researcher working on generative models for 3D and 4D reconstruction, multi-view perception, geometric vision and neural rendering. Ph.D. from ETH Zurich, with research at Google and Meta Reality Labs. Publications at CVPR, ICCV, NeurIPS, TPAMI and ISPRS.">
   <meta property="og:url" content="https://nandometzger.github.io/">
-  <meta property="og:image" content="https://nandometzger.github.io/assets/images/Nando_Portrait.jpg">
+  <meta property="og:image" content="https://nandometzger.github.io/assets/images/social_card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Nando Metzger, generative 3D/4D vision researcher and builder">
   <meta property="profile:first_name" content="Nando">
   <meta property="profile:last_name" content="Metzger">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="@nandometzger">
-  <meta name="twitter:creator" content="@nandometzger">
+  <meta name="twitter:site" content="@NandoMetzger">
+  <meta name="twitter:creator" content="@NandoMetzger">
   <meta name="twitter:title" content="Nando Metzger - Generative 3D/4D Vision Researcher">
   <meta name="twitter:description" content="Nando Metzger is a computer vision researcher working on generative models for 3D and 4D reconstruction, multi-view perception, geometric vision and neural rendering. Ph.D. from ETH Zurich, with research at Google and Meta Reality Labs. Publications at CVPR, ICCV, NeurIPS, TPAMI and ISPRS.">
-  <meta name="twitter:image" content="https://nandometzger.github.io/assets/images/Nando_Portrait.jpg">
+  <meta name="twitter:image" content="https://nandometzger.github.io/assets/images/social_card.jpg">
 
   <!-- Person entity: lets search engines tie the name to these profiles
        explicitly instead of inferring it from link text. -->
@@ -52,7 +57,10 @@
       "https://scholar.google.ch/citations?hl=en&user=pGqbcuIAAAAJ",
       "https://github.com/nandometzger",
       "https://www.linkedin.com/in/nando-metzger-68aa0518b/",
-      "https://twitter.com/nandometzger",
+      "https://x.com/NandoMetzger",
+      "https://orcid.org/0000-0002-0299-3064",
+      "https://openreview.net/profile?id=~Nando_Metzger1",
+      "https://huggingface.co/nandometzger",
       "https://medium.com/@nandometzger"
     ]
   }
@@ -63,46 +71,46 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=21e8a3eb">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=6ed8cbea">
 
-</head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5FBRP8LCRB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-5FBRP8LCRB');
+  </script>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-5FBRP8LCRB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag() { dataLayer.push(arguments); }
-  gtag('js', new Date());
-  gtag('config', 'G-5FBRP8LCRB');
-</script>
-<script>
-function decodePart(hex, shift) {
-  var out = '';
-  for (var i = 0; i < hex.length; i += 2) {
-    out += String.fromCharCode(parseInt(hex.substr(i, 2), 16) - shift);
-  }
-  return out;
-}
-function revealEmail(el) {
-  var p2 = document.body.dataset.cx2;
-  var email = decodePart(el.dataset.cx1, 7) + decodePart(p2, 13);
-  var parent = el.parentElement;
-  var i = 0;
-  parent.innerHTML = '<span class="email-revealing"></span>';
-  var span = parent.querySelector('.email-revealing');
-  function type() {
-    if (i < email.length) {
-      span.textContent += email[i];
-      i++;
-      setTimeout(type, 40);
-    } else {
-      span.className = '';
-      span.innerHTML = '<a href="mailto:' + email + '">' + email + '</a>';
+  <script>
+  function decodePart(hex, shift) {
+    var out = '';
+    for (var i = 0; i < hex.length; i += 2) {
+      out += String.fromCharCode(parseInt(hex.substr(i, 2), 16) - shift);
     }
+    return out;
   }
-  type();
-}
-</script>
+  function revealEmail(el) {
+    var p2 = document.body.dataset.cx2;
+    var email = decodePart(el.dataset.cx1, 7) + decodePart(p2, 13);
+    var parent = el.parentElement;
+    var i = 0;
+    parent.innerHTML = '<span class="email-revealing"></span>';
+    var span = parent.querySelector('.email-revealing');
+    function type() {
+      if (i < email.length) {
+        span.textContent += email[i];
+        i++;
+        setTimeout(type, 40);
+      } else {
+        span.className = '';
+        span.innerHTML = '<a href="mailto:' + email + '">' + email + '</a>';
+      }
+    }
+    type();
+  }
+  </script>
+</head>
 
 <body data-cx2="727f4d7c8281797c7c783b707c7a">
   <table
@@ -260,7 +268,7 @@ function revealEmail(el) {
                       <a href="https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en">Konrad Schindler</a>,
                       <a href="https://federicotombari.github.io/">Federico Tombari</a>
                       <br>
-                      <em>CVPR</em>, 2026 &nbsp;<font color="red"><strong>(Highlight, top 3%)</strong></font>
+                      <em>CVPR</em>, 2026 &nbsp;<strong class="award">(Highlight, top 3%)</strong>
                       <br>
                       <span class="role">First author: method, implementation, and experiments.</span>
                       <br>
@@ -339,8 +347,7 @@ function revealEmail(el) {
                       <br>
                       <em>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</em>, 2025
                       <br>
-                      <span class="role">Equal contribution: led the high-resolution work.</span> &nbsp <font
-                        color="red"><strong></strong></font>
+                      <span class="role">Equal contribution: led the high-resolution work.</span>
                       <br>
                       <a href="https://arxiv.org/abs/2505.09358">arXiv</a>
                       /
@@ -472,7 +479,7 @@ function revealEmail(el) {
                       <a href="https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en">Konrad Schindler</a>
 
                       <br>
-                      <em>CVPR</em>, 2024 &nbsp;<font color="red"><strong>(Oral, Best Paper Candidate, top 0.17%)</strong></font>
+                      <em>CVPR</em>, 2024 &nbsp;<strong class="award">(Oral, Best Paper Candidate, top 0.17%)</strong>
                       <br>
                       <a href="https://marigoldmonodepth.github.io/">project page</a>
                       /
@@ -497,7 +504,7 @@ function revealEmail(el) {
                     <td class="card-media">
                       <div class="one">
                         <div class="two" id='betterdepth_image'>
-                          <img src='assets/BetterDepth_depth.jpg' width=100% alt="BetterDepth teaser" loading="lazy">
+                          <img src='assets/BetterDepth_depth.jpg' style="width:100%" alt="BetterDepth teaser" loading="lazy">
                         </div>
                         <img src='assets/BetterDepth_cat.jpg' width="160" alt="BetterDepth teaser" loading="lazy">
                       </div>
@@ -621,7 +628,7 @@ function revealEmail(el) {
                             <source src="assets/images/diffusion_vid.mp4" type="video/mp4">
                             Your browser does not support the video tag.
                           </video></div>
-                        <img src='assets/images/dada_sq.jpg' width=100% alt="DADA teaser" loading="lazy">
+                        <img src='assets/images/dada_sq.jpg' style="width:100%" alt="DADA teaser" loading="lazy">
                       </div>
                     </td>
                     <td class="card-text">
@@ -695,7 +702,7 @@ function revealEmail(el) {
                             <source src="assets/images/stone_tagged2.mp4" type="video/mp4">
                             Your browser does not support the video tag.
                           </video></div>
-                        <img src='assets/images/stone_tagged2.jpg' width=100% alt="MLFocalLengths teaser" loading="lazy">
+                        <img src='assets/images/stone_tagged2.jpg' style="width:100%" alt="MLFocalLengths teaser" loading="lazy">
                       </div>
                     </td>
                     <td class="card-text">
@@ -740,7 +747,7 @@ function revealEmail(el) {
                             <source src="assets/images/popcorn_rec.mp4" type="video/mp4">
                             Your browser does not support the video tag.
                           </video></div>
-                        <img src='assets/images/popcorn_preview.jpg' width=100% alt="POPCORN teaser" loading="lazy">
+                        <img src='assets/images/popcorn_preview.jpg' style="width:100%" alt="POPCORN teaser" loading="lazy">
                       </div>
                     </td>
                     <td class="card-text">
@@ -777,7 +784,7 @@ function revealEmail(el) {
                   <tr class="card">
                     <td class="card-media">
                       <div class="one">
-                                                <img src='assets/images/pomelo_map2.jpg' width=100% alt="POMELO teaser" loading="lazy">
+                                                <img src='assets/images/pomelo_map2.jpg' style="width:100%" alt="POMELO teaser" loading="lazy">
                       </div>
                                           </td>
                     <td class="card-text">
@@ -929,7 +936,7 @@ function revealEmail(el) {
                   <tr class="card">
                     <td class="card-media">
                       <div class="one">
-                                                <img src='assets/images/ODERNN.png' width=100% alt="Crop Classification under Varying Cloud Cover with Neural Ordinary Differential Equations teaser" loading="lazy">
+                                                <img src='assets/images/ODERNN.png' style="width:100%" alt="Crop Classification under Varying Cloud Cover with Neural Ordinary Differential Equations teaser" loading="lazy">
                       </div>
                                           </td>
                     <td class="card-text">
@@ -963,7 +970,7 @@ function revealEmail(el) {
                     <td class="card-media">
                       <div class="one">
                         <div class="two" id='circumpolarLST_image'>
-                          <img src='assets/temp2.jpg' width=100% alt="Four decades of circumpolar super-resolved satellite land surface temperature data teaser" loading="lazy">
+                          <img src='assets/temp2.jpg' style="width:100%" alt="Four decades of circumpolar super-resolved satellite land surface temperature data teaser" loading="lazy">
                         </div>
                         <img src='assets/temp1.jpg' width="160" alt="Four decades of circumpolar super-resolved satellite land surface temperature data teaser" loading="lazy">
                       </div>
@@ -997,7 +1004,7 @@ function revealEmail(el) {
                   <tr class="card flagged">
                     <td class="card-media">
                       <div class="one">
-                                                <img src='assets/images/forecasting.jpg' width=100% alt="Urban Change Forecasting from Satellite Images teaser" loading="lazy">
+                                                <img src='assets/images/forecasting.jpg' style="width:100%" alt="Urban Change Forecasting from Satellite Images teaser" loading="lazy">
                       </div>
                                           </td>
                     <td class="card-text">
@@ -1011,7 +1018,7 @@ function revealEmail(el) {
                       <a href="https://scholar.google.ch/citations?user=sxLG1rgAAAAJ&hl=en">Jan Dirk Wegner</a>,
                       <a href="https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en">Konrad Schindler</a>,
                       <br>
-                      <em>PFG</em>, 2023 &nbsp;<font color="red"><strong>(Karl Kraus Award, 1st place)</strong></font>
+                      <em>PFG</em>, 2023 &nbsp;<strong class="award">(Karl Kraus Award, 1st place)</strong>
                       <br>
                       <a href="https://link.springer.com/article/10.1007/s41064-023-00258-8">paper</a>
                       <p>
@@ -1025,7 +1032,7 @@ function revealEmail(el) {
                     <td class="card-media">
                       <div class="one">
                         <div class="two" id='snow_image'>
-                          <img src='assets/fog1.jpg' width=100% alt="Automatic Image Compositing and Snow Segmentation for Alpine Snow Cover Monitoring teaser" loading="lazy">
+                          <img src='assets/fog1.jpg' style="width:100%" alt="Automatic Image Compositing and Snow Segmentation for Alpine Snow Cover Monitoring teaser" loading="lazy">
                         </div>
                         <img src='assets/fog2.jpg' width="160" alt="Automatic Image Compositing and Snow Segmentation for Alpine Snow Cover Monitoring teaser" loading="lazy">
                       </div>
@@ -1057,7 +1064,7 @@ function revealEmail(el) {
                   <tr class="card flagged">
                     <td class="card-media">
                       <div class="one">
-                                                <img src='assets/images/DSMref.jpg' width=100% alt="DSM Refinement with Deep Encoder-Decoder Networks teaser" loading="lazy">
+                                                <img src='assets/images/DSMref.jpg' style="width:100%" alt="DSM Refinement with Deep Encoder-Decoder Networks teaser" loading="lazy">
                       </div>
                                           </td>
                     <td class="card-text">
@@ -1069,7 +1076,7 @@ function revealEmail(el) {
                       <a href="https://scholar.google.ch/citations?user=P-op4CgAAAAJ&hl=de">Corinne Stucker</a>,
                       <a href="https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en">Konrad Schindler</a>,
                       <br>
-                      <em>arXiv</em>, 2020 &nbsp;<font color="red"><strong>(Karl Kraus Award, 3rd place)</strong></font>
+                      <em>arXiv</em>, 2020 &nbsp;<strong class="award">(Karl Kraus Award, 3rd place)</strong>
                       <br>
                       <a href="https://arxiv.org/abs/2012.07427">paper</a>
                       <p>
@@ -1133,10 +1140,10 @@ function revealEmail(el) {
                               Denver, CO, where Elastic3D was a Highlight.</li>
                             <li>May 2026: Our 42-year circumpolar land surface temperature record was published in
                               <a href="https://doi.org/10.1038/s41597-026-07399-6">Scientific Data</a>.</li>
-                            <li>February 2026: I started at Athlence Sports as Founding Technical Hire, Generative
-                              3D/4D Vision.</li>
                             <li>February 2026: Elastic3D was accepted to CVPR 2026, and later selected as a
                               Highlight (top 3%).</li>
+                            <li>February 2026: I started at Athlence Sports as Founding Technical Hire, Generative
+                              3D/4D Vision.</li>
                             <li>5th February 2026: I successfully defended my Ph.D. at ETH Zurich. The thesis is
                               <a href="https://doi.org/10.3929/ethz-c-000802163">open access</a>.</li>
                           </ul>
