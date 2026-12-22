@@ -623,23 +623,30 @@ table.exp td.exp-logo {
 /* Imflora has no wordmark of its own, so one is set here rather than baked
    into a bitmap: it stays crisp at any size, uses the page's own display
    face, and can be corrected without re-exporting an image. */
-table.exp td.exp-logo a.lockup {
+/* The stealth startup has no page to link to, so its lockup is a span and
+   not a link. It takes the same layout, in the ink of its own mark rather
+   than Imflora's green. The marks' heights are set with the other logos
+   below, because a solid disc and three pale ones cannot share one. */
+table.exp td.exp-logo .lockup {
   display: inline-flex;
   align-items: center;
   gap: 9px;
+}
+
+table.exp td.exp-logo a.lockup {
   color: #46523c;
 }
 
-table.exp td.exp-logo a.lockup span {
+table.exp td.exp-logo span.lockup {
+  color: #16181b;
+}
+
+table.exp td.exp-logo .lockup span {
   font-family: 'Space Grotesk', 'Lato', Verdana, sans-serif;
   font-weight: 700;
   font-size: 16px;
   letter-spacing: -0.015em;
   white-space: nowrap;
-}
-
-table.exp td.exp-logo a.lockup img {
-  height: 36px;
 }
 
 table.exp td.exp-date {
@@ -672,6 +679,7 @@ table.exp td.exp-date {
 
 .exp-logo img[src*="athlence"]  { height: 27px; }   /* the lockup is 5.5:1 */
 .exp-logo img[src*="imflora"]   { height: 36px; }   /* set beside its wordmark */
+.exp-logo img[src*="stealth"]   { height: 26px; }   /* all ink, so well under Imflora */
 .exp-logo img[src*="Google"]    { height: 43px; }
 .exp-logo img[src*="meta"]      { height: 28px; }
 .exp-logo img[src*="eth_logo"]  { height: 24px; }
@@ -842,18 +850,14 @@ ul.talks .talk-year {
     width: 74px !important;
   }
 
-  /* Side by side, the Imflora lockup is ~120px wide and will not fit. */
-  table.exp td.exp-logo a.lockup {
+  /* Side by side, the lockups are 130-150px wide and will not fit. */
+  table.exp td.exp-logo .lockup {
     flex-direction: column;
     gap: 4px;
   }
 
-  table.exp td.exp-logo a.lockup span {
+  table.exp td.exp-logo .lockup span {
     font-size: 11.5px;
-  }
-
-  table.exp td.exp-logo a.lockup img {
-    height: 26px;
   }
 
   /* The date is the one thing narrow enough to be worth wrapping rather
@@ -868,6 +872,7 @@ ul.talks .talk-year {
      re-guessed at a new size. */
   .exp-logo img[src*="athlence"]  { height: 20px; }
   .exp-logo img[src*="imflora"]   { height: 26px; }
+  .exp-logo img[src*="stealth"]   { height: 19px; }
   .exp-logo img[src*="Google"]    { height: 30px; }
   .exp-logo img[src*="meta"]      { height: 19px; }
   .exp-logo img[src*="eth_logo"]  { height: 15px; }
@@ -921,16 +926,13 @@ ul.talks .talk-year {
     padding: 12px 0;
   }
 
-  table.exp td.exp-logo a.lockup span {
+  table.exp td.exp-logo .lockup span {
     font-size: 10.5px;
-  }
-
-  table.exp td.exp-logo a.lockup img {
-    height: 24px;
   }
 
   .exp-logo img[src*="athlence"]  { height: 17px; }
   .exp-logo img[src*="imflora"]   { height: 24px; }
+  .exp-logo img[src*="stealth"]   { height: 17px; }
   .exp-logo img[src*="Google"]    { height: 28px; }
   .exp-logo img[src*="meta"]      { height: 17px; }
   .exp-logo img[src*="eth_logo"]  { height: 14px; }
@@ -952,17 +954,14 @@ ul.talks .talk-year {
 
   .exp-logo img[src*="athlence"]  { height: 15px; }
   .exp-logo img[src*="imflora"]   { height: 21px; }
+  .exp-logo img[src*="stealth"]   { height: 15px; }
   .exp-logo img[src*="Google"]    { height: 25px; }
   .exp-logo img[src*="meta"]      { height: 15px; }
   .exp-logo img[src*="eth_logo"]  { height: 12px; }
   .exp-logo img[src*="barry"]     { height: 10px; }
 
-  table.exp td.exp-logo a.lockup span {
+  table.exp td.exp-logo .lockup span {
     font-size: 9.5px;
-  }
-
-  table.exp td.exp-logo a.lockup img {
-    height: 21px;
   }
 }
 
